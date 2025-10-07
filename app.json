@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Fundflow",
+    "slug": "decool",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/playstore-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/playstore-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/playstore-icon.png",
+        "backgroundColor": "#ffffff",
+        "versionCode" : 3
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.decool.decool"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c6fa9082-ca16-483b-a87d-14b6da7b267d"
+      }
+    }
+  }
+}
